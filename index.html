@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browser-based relationship map.">
+  <title>Relationship map</title>
+  <link rel="stylesheet" href="./Relationship map_files/styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">⌘</span>
+      <span>Relationship map</span>
+    </div>
+    <span class="privacy">The information is only stored in this browser.</span>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h1>Who are your important people?</h1>
+      <p>Answer each statement briefly with a name, for example “mother.” The map shows the connections in the format Me → role → person.</p>
+    </section>
+
+    <section class="workspace" aria-label="Relationship map workspace">
+      <section class="card question-card" aria-labelledby="question">
+        <div class="eyebrow" id="counter">Statement 1 / 13 · listener</div>
+        <div class="progress" aria-hidden="true"><span id="progress-bar" style="width: 7.69231%;"></span></div>
+        <h2 id="question">I have a person... when I need a good listener.</h2>
+        <label for="answer">Who or what role?</label>
+        <input id="answer" type="text" maxlength="60" autocomplete="off" list="answer-suggestions" placeholder="For example, mother">
+        <datalist id="answer-suggestions"></datalist>
+        <div class="answer-history" id="answer-history" hidden="">
+          <p>Select previous answer</p>
+          <div id="previous-answers"></div>
+        </div>
+        <div class="navigation">
+          <button class="button secondary" id="previous" type="button" disabled="">Previous</button>
+          <button class="button primary" id="next" type="button">Next</button>
+        </div>
+      </section>
+
+      <section class="card map-card" aria-labelledby="map-title">
+        <div class="map-head">
+          <div>
+            <h2 id="map-title">Your relationship map</h2>
+            <p>Me → role → person. Select a role to go to the answer.</p>
+          </div>
+          <span class="map-status" id="map-status">No answers</span>
+        </div>
+        <div class="map-wrap">
+          <div id="map" aria-live="polite">
+            <p class="empty-map">Type the first name or role.<br>The map will be built automatically.</p>
+          </div>
+        </div>
+        <div class="role-list">
+          <h3 id="roles-title">Selected role</h3>
+          <div id="roles"><span class="role empty">Respond to the statement to see the connections.</span></div>
+        </div>
+      </section>
+    </section>
+
+    <div class="footer-actions">
+      <button class="button secondary reset" id="reset" type="button">Clear all responses</button>
+    </div>
+  </main>
+
+  <script src="./Relationship map_files/app.js.download"></script>
+</body>
+</html>
