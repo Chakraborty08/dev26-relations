@@ -41,9 +41,9 @@
     }
 
     function renderQuestion() {
-      counter.textContent = Statement ${current + 1} / ${prompts.length} · ${prompts[current].role}`;
+      counter.textContent = `Statement ${current + 1} / ${prompts.length} · ${prompts[current].role}`;
       progressBar.style.width = `${((current + 1) / prompts.length) * 100}%`;
-      question.textContent = I have a person...  ${prompts[current].question}.`;
+      question.textContent = `I have a person...  ${prompts[current].question}.`;
       answer.value = answers[current] || "";
       previous.disabled = current === 0;
       next.textContent = current === prompts.length - 1 ? "Done" : "Next";
