@@ -1,8 +1,8 @@
 const prompts = [
-  { question: "when I need a patient listener who understands my thoughts", role: "listener" },
-  { question: "from whom I get constructive feedback on my coding and projects", role: "encourager" },
-  { question: "from whom I get support when studying abroad feels overwhelming", role: "comforter" },
-  { question: "who pushes me to level up my software engineering and problem-solving skills", role: "booster" },
+  { question: "when I want to brainstorm web development ideas and frontend layouts", role: "listener" },
+  { question: "from whom I get constructive feedback on my web developer portfolio and code", role: "encourager" },
+  { question: "from whom I get support when balancing coursework and building web apps feels overwhelming", role: "comforter" },
+  { question: "who pushes me to level up my web development and problem-solving skills", role: "booster" },
   { question: "who reminds me that my effort and learning journey have real value", role: "validator" },
   { question: "who helps me discover and strengthen my technical and personal strengths", role: "supporter" },
   { question: "with whom I can share genuine warmth, trust, and closeness", role: "safe base" },
